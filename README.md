@@ -37,7 +37,7 @@ Question ──────► 2. Recherche BM25 ──► passages les plus per
 
 ## Le jeu de questions
 
-`data/questions.csv` : 40 questions, dont 36 dont la réponse est dans le livret (durée, joueurs, terrain, hors-jeu, fautes, coups francs, penalty, touche, corner, **trois nouveautés 2026/27**) et 4 hors document. Les réponses de référence ont été rédigées à partir des Lois du Jeu ; celles contestées pendant l'évaluation ont été vérifiées dans le livret (une corrigée, q30), et la relecture complète ligne à ligne est en cours.
+`data/questions.csv` : 40 questions, dont 36 dont la réponse est dans le livret (durée, joueurs, terrain, hors-jeu, fautes, coups francs, penalty, touche, corner, **trois nouveautés 2026/27**) et 4 hors document. Les réponses de référence ont été rédigées à partir des Lois du Jeu ; celles contestées pendant l'évaluation ont été vérifiées dans le livret (une corrigée, q30). Les autres n'ont pas encore été relues une à une : c'est la prochaine étape (voir Limites).
 
 ## Résultats (modèle `mistral-large-4`, température 0, 40 questions)
 
